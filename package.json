@@ -1,0 +1,25 @@
+{
+    "name": "school_management_system",
+    "version": "1.0.0",
+    "description": "A Simple API that utilizes Node.js and Express.js for providing a school management system.",
+    "main": "server.js",
+    "scripts": {
+        "start": "nodemon server.js",
+        "start:prod": "cross-env NODE_ENV=production nodemon server.js",
+        "debug": "ndb server.js"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "bcryptjs": "^3.0.2",
+        "dotenv": "^17.2.1",
+        "express": "^5.1.0",
+        "jsonwebtoken": "^9.0.2",
+        "mongoose": "^8.18.0",
+        "morgan": "^1.10.1"
+    },
+    "devDependencies": {
+        "cross-env": "^10.0.0",
+        "prettier": "^3.6.2"
+    }
+}
